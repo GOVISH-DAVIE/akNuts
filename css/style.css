@@ -1178,7 +1178,7 @@ ul.re_post li {
 }
 
 .news_page h4 {
-     font-size: 27px;
+     font-size: 25px;
      font-weight: 700;
      line-height: 1.4;
      margin-bottom: 8px;
@@ -1187,7 +1187,7 @@ ul.re_post li {
 
 .news_page p,
 .news_page li {
-     font-size: 20px;
+     font-size: 17px;
      line-height: 1.8;
      color: #333;
 }
@@ -1206,6 +1206,29 @@ ul.re_post li {
      padding-left: 1.2em;
 }
 
+.quality_content h2 {
+     margin-bottom: 14px;
+}
+
+.quality_content p {
+     font-size: 17px;
+     line-height: 1.8;
+     margin-bottom: 12px;
+}
+
+.quality_list {
+     padding-left: 1.2em;
+     margin: 4px 0 14px;
+}
+
+.quality_list li {
+     list-style: disc;
+     font-size: 17px;
+     line-height: 1.8;
+     margin-bottom: 2px;
+     color: #333;
+}
+
 @media (max-width: 767px) {
      .nutrition_section h3 {
           font-size: 24px;
@@ -1220,7 +1243,7 @@ ul.re_post li {
      }
 
      .news_page h4 {
-          font-size: 24px;
+          font-size: 22px;
      }
 
      .news_page p,
