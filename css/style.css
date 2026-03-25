@@ -561,7 +561,7 @@ ul.email li img {
 /** building **/
 
 .building {
-     padding-top: 323px;
+     padding-top: 453px;
      /* background-color: #000; */
      background: url(../images/bg.png);
      background-size: 100% 100%;
@@ -764,6 +764,39 @@ ul.email li img {
      padding-bottom: 0;
 }
 
+/* Full-width tagline above Core Values (overrides float/width from .instant .titlepage) */
+.instant .row.instant-tagline-row {
+     clear: both;
+     width: 100%;
+}
+
+.instant .titlepage.instant-tagline-block {
+     float: none;
+     width: 100%;
+     max-width: none;
+     margin-left: auto;
+     margin-right: auto;
+     padding-top: 24px;
+     padding-bottom: 8px;
+     text-align: center;
+}
+
+.instant .titlepage.instant-tagline-block h3 {
+     color: #251d12;
+     font-weight: 600;
+     margin-bottom: 0.4em;
+}
+
+.instant .titlepage.instant-tagline-block .tagline {
+     color: #fff;
+     padding: 10px 20px 20px 20px;
+     margin: 0 auto;
+     max-width: 720px;
+     line-height: 1.55;
+     font-size: 1.15em;
+     font-weight: 500;
+}
+
 .instant .titlepage h2 {
      font-weight: 600;
      text-transform: none;
@@ -932,6 +965,268 @@ ul.re_post li {
 
 .inner_page .footer {
      padding-top: 10px;
+}
+
+/* Products and nutrition section refresh */
+.section_heading {
+     font-weight: 700;
+     margin-bottom: 10px;
+}
+
+.section_intro {
+     margin-bottom: 20px;
+}
+
+.product_tags {
+     margin-top: 12px;
+}
+
+.product_tags li {
+     display: inline-block;
+     background: #fff6df;
+     color: #4c3325;
+     border: 1px solid #f2ddb6;
+     border-radius: 20px;
+     padding: 4px 10px;
+     margin: 0 6px 6px 0;
+     font-size: 13px;
+}
+
+.packaging_box {
+     height: 100%;
+     background: #fffaf0;
+     border: 1px solid #f2ddb6;
+     border-radius: 8px;
+     padding: 18px 16px;
+}
+
+.packaging_box h5 {
+     font-size: 18px;
+     font-weight: 700;
+     margin-bottom: 8px;
+}
+
+.supply_points {
+     list-style: disc;
+     margin: 10px 0 16px 20px;
+}
+
+.supply_points li {
+     list-style: disc;
+     font-size: 16px;
+     line-height: 1.7;
+     margin-bottom: 4px;
+}
+
+.nutrition_section .nutrition_table_wrap {
+     background: #fffaf0;
+     border: 1px solid #f2ddb6;
+     border-radius: 8px;
+     padding: 18px 18px 10px 18px;
+     margin-top: 8px;
+}
+
+.nutrition_section .nutrition_table_wrap h4 {
+     font-size: 20px;
+     font-weight: 700;
+     margin-bottom: 12px;
+}
+
+.nutrition_accordion .card {
+     border: 1px solid #f2ddb6;
+     margin-bottom: 10px;
+     border-radius: 8px;
+     overflow: hidden;
+}
+
+.nutrition_accordion .card-header {
+     background: #fffaf0;
+     border-bottom: 1px solid #f2ddb6;
+     padding: 0;
+}
+
+.nutrition_accordion .btn-link {
+     color: #2b1a12;
+     font-weight: 700;
+     width: 100%;
+     text-align: left;
+     padding: 14px 18px;
+     text-decoration: none !important;
+}
+
+.nutrition_accordion .btn-link:hover,
+.nutrition_accordion .btn-link:focus {
+     text-decoration: none !important;
+     color: #7f1410;
+}
+
+.nutrition_accordion .card-body {
+     font-size: 16px;
+     line-height: 1.75;
+     color: #222;
+     background: #fff;
+}
+
+.nutrition_closing_text {
+     margin-top: 16px;
+}
+
+/* Home page nutrition teaser */
+.home_nutrition_teaser {
+     padding-top: 25px;
+     padding-bottom: 35px;
+     background: #fffdf5;
+}
+
+.home_nutrition_teaser .titlepage {
+     padding-bottom: 20px;
+}
+
+.home_health_highlight {
+     height: 100%;
+     background: #fff;
+     border: 1px solid #f2ddb6;
+     border-radius: 8px;
+     padding: 18px 14px;
+     text-align: center;
+}
+
+.home_health_highlight h4 {
+     font-size: 17px;
+     font-weight: 700;
+     margin: 10px 0 8px 0;
+     color: #251d12;
+}
+
+.home_health_highlight p {
+     font-size: 15px;
+     line-height: 1.55;
+     color: #444;
+     margin: 0;
+}
+
+.home_health_icon {
+     display: inline-flex;
+     align-items: center;
+     justify-content: center;
+     width: 48px;
+     height: 48px;
+     border-radius: 50%;
+     background: #fff6df;
+     color: #7f1410;
+     font-size: 22px;
+}
+
+/* Quality page stamp image sizing */
+.quality_stamp_img {
+     width: 100%;
+     max-width: 420px;
+     height: auto;
+     object-fit: contain;
+     margin: 10px auto 0;
+     display: block;
+}
+
+/* Consistent typography rhythm for content-heavy pages */
+.nutrition_section .titlepage p {
+     max-width: 980px;
+     font-size: 18px;
+     line-height: 1.8;
+}
+
+.nutrition_section .titlepage h2 {
+     margin-bottom: 12px;
+}
+
+.nutrition_section h3 {
+     font-size: 28px;
+     font-weight: 700;
+     line-height: 1.35;
+     margin: 24px 0 8px;
+     color: #251d12;
+}
+
+.nutrition_section h3:first-of-type {
+     margin-top: 8px;
+}
+
+.nutrition_section p {
+     font-size: 17px;
+     line-height: 1.85;
+     margin-bottom: 12px;
+}
+
+.nutrition_section .nutrition_table_wrap table td,
+.nutrition_section .nutrition_table_wrap table th {
+     font-size: 15px;
+     line-height: 1.6;
+     vertical-align: middle;
+}
+
+.news_page h1 {
+     font-size: 40px;
+     font-weight: 700;
+     margin-bottom: 30px !important;
+}
+
+.news_page h2 {
+     font-size: 32px;
+     font-weight: 700;
+     line-height: 1.35;
+     margin-bottom: 18px !important;
+     color: #251d12;
+}
+
+.news_page h4 {
+     font-size: 27px;
+     font-weight: 700;
+     line-height: 1.4;
+     margin-bottom: 8px;
+     color: #2d2016;
+}
+
+.news_page p,
+.news_page li {
+     font-size: 20px;
+     line-height: 1.8;
+     color: #333;
+}
+
+.timeline_item {
+     border-left: 3px solid #ddd;
+     padding: 0 0 18px 18px;
+     margin-bottom: 22px;
+}
+
+.news_update_item {
+     margin-bottom: 28px;
+}
+
+.news_page ul {
+     padding-left: 1.2em;
+}
+
+@media (max-width: 767px) {
+     .nutrition_section h3 {
+          font-size: 24px;
+     }
+
+     .news_page h1 {
+          font-size: 34px;
+     }
+
+     .news_page h2 {
+          font-size: 28px;
+     }
+
+     .news_page h4 {
+          font-size: 24px;
+     }
+
+     .news_page p,
+     .news_page li {
+          font-size: 18px;
+     }
 }
 
 
