@@ -1078,6 +1078,118 @@ ul.re_post li {
      background: #fffdf5;
 }
 
+/* Home page macadamia intro */
+.home_macadamia_section {
+     padding: 26px 0 24px;
+     background: linear-gradient(180deg, #fffef9 0%, #fffaf0 100%);
+}
+
+.home_macadamia_card {
+     background: #ffffff;
+     border: 1px solid #f1dfb8;
+     border-left: 6px solid #9b2b14;
+     border-radius: 10px;
+     padding: 26px 24px;
+     box-shadow: 0 10px 30px rgba(42, 30, 10, 0.08);
+}
+
+.home_macadamia_inner {
+     margin: 0;
+}
+
+.home_macadamia_badge {
+     display: inline-block;
+     font-size: 12px;
+     letter-spacing: 0.08em;
+     text-transform: uppercase;
+     background: #fff1cc;
+     color: #7f1410;
+     font-weight: 700;
+     padding: 6px 10px;
+     border-radius: 999px;
+     margin-bottom: 12px;
+}
+
+.home_macadamia_card h2 {
+     margin-bottom: 12px;
+}
+
+.home_macadamia_card p {
+     font-size: 17px;
+     line-height: 1.8;
+     color: #2f2f2f;
+     margin-bottom: 12px;
+}
+
+.home_macadamia_card p:last-child {
+     margin-bottom: 0;
+}
+
+.home_macadamia_points {
+     height: 100%;
+     border-left: 1px solid #efdfbd;
+     padding: 6px 0 6px 26px;
+}
+
+.home_macadamia_points h3 {
+     font-size: 26px;
+     line-height: 1.3;
+     color: #251d12;
+     font-weight: 700;
+     margin-bottom: 14px;
+}
+
+.home_macadamia_points ul {
+     list-style: none;
+     margin: 0;
+     padding: 0;
+}
+
+.home_macadamia_points ul li {
+     font-size: 16px;
+     line-height: 1.7;
+     color: #2f2f2f;
+     display: flex;
+     align-items: flex-start;
+     margin-bottom: 10px;
+}
+
+.home_macadamia_points ul li:last-child {
+     margin-bottom: 0;
+}
+
+.home_macadamia_points ul li i {
+     color: #7f1410;
+     margin-right: 10px;
+     margin-top: 5px;
+     flex-shrink: 0;
+}
+
+@media (max-width: 991px) {
+     .home_macadamia_section {
+          padding: 20px 0;
+     }
+
+     .home_macadamia_card {
+          padding: 20px 16px;
+     }
+
+     .home_macadamia_points h3 {
+          font-size: 22px;
+     }
+
+     .home_macadamia_points {
+          border-left: 0;
+          border-top: 1px solid #efdfbd;
+          padding: 18px 0 0;
+     }
+
+     .home_macadamia_card p {
+          font-size: 16px;
+          line-height: 1.75;
+     }
+}
+
 .home_nutrition_teaser .titlepage {
      padding-bottom: 20px;
 }
